@@ -17,7 +17,7 @@
 html { font-size: 100%; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
 body {
   margin: 0; background: var(--cream); color: var(--ink);
-  font-family: var(--font); font-size: 1.125rem; line-height: 1.65;
+  font-family: var(--font); font-size: 1.125rem; line-height: 1.5;
 }
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3 { line-height: 1.2; color: var(--navy); margin: 0 0 .6em; text-wrap: balance; }

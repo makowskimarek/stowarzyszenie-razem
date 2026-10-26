@@ -9,7 +9,7 @@
 <link rel="icon" href="../img/favicon.png" type="image/png">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/dostepnosc.css">
-<script>document.documentElement.classList.add('js');try{var a=JSON.parse(localStorage.getItem('razem-a11y'))||{};['contrast','readable','links','focus','nomotion'].forEach(function(k){if(a[k])document.documentElement.classList.add('a11y-'+k)});if(a.size)document.documentElement.classList.add('a11y-size-'+a.size)}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var a=JSON.parse(localStorage.getItem('razem-a11y'))||{};if(a.contrast===1||a.contrast===2)document.documentElement.classList.add('a11y-c'+a.contrast);}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -70,7 +70,7 @@
       </ul>
     </div>
   </div>
-  <div class="wrap footer-bottom"><p>© <span id="rok">2026</span> Stowarzyszenie „RAZEM”. Strona została przygotowana z myślą o dostępności. Ustawienia (kontrast, rozmiar tekstu i inne) znajdziesz pod przyciskiem z ikoną człowieka przy prawej krawędzi ekranu.</p></div>
+  <div class="wrap footer-bottom"><p>© <span id="rok">2026</span> Stowarzyszenie „RAZEM”. Strona została przygotowana z myślą o dostępności. Kontrast zmienisz przyciskami na samej górze strony.</p></div>
 </footer>
 <script src="../js/menu.js"></script>
 <script src="../js/dostepnosc.js"></script>
