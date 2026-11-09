@@ -24,17 +24,17 @@
   function build() {
     var bar = document.createElement('div');
     bar.className = 'a11y-bar';
-    bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Ustawienia wyglądu strony');
 
-    var html = '<div class="wrap a11y-bar-row">' +
-      '<div class="a11y-group" role="group" aria-labelledby="a11y-l1"><span id="a11y-l1" class="a11y-gl">Kontrast</span>';
+    var html = '<div class="a11y-group" role="group" aria-labelledby="a11y-l1"><span id="a11y-l1" class="a11y-gl">Kontrast</span>';
     CONTRASTS.forEach(function (c, i) {
       html += '<button type="button" class="a11y-opt a11y-k-' + c[1] + '" data-contrast="' + i + '" aria-label="' + c[0] + '">A</button>';
     });
-    html += '</div><p class="sr-only" role="status" aria-live="polite" id="a11y-status"></p></div>';
+    html += '</div><p class="sr-only" role="status" aria-live="polite" id="a11y-status"></p>';
     bar.innerHTML = html;
-    document.body.insertBefore(bar, document.body.firstChild);
+    // pierwszy element w nagłówku (przed logo), więc Tab zaczyna od przycisków kontrastu
+    var row = document.querySelector('.header-row');
+    if (row) row.insertBefore(bar, row.firstChild);
+    else document.body.insertBefore(bar, document.body.firstChild);
 
     var status = bar.querySelector('#a11y-status');
     function sync(announce) {
