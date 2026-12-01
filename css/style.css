@@ -197,3 +197,10 @@ address { font-style: normal; margin-bottom: .6rem; }
 .person-role { font-weight: 700; color: var(--green-dark); margin-bottom: .6em; }
 .person-text p:last-child { margin-bottom: 0; }
 @media (min-width: 40rem) { .person { grid-template-columns: 11rem 1fr; gap: 2.5rem; } }
+
+/* Ikony-linki w stopce */
+.footer-links { display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.footer-links li { margin: 0; }
+.footer-logo { display: inline-block; }
+.footer-logo img { display: block; width: 3.25rem; height: 3.25rem; object-fit: contain; }
+.footer-logo:focus-visible img { outline: 3px solid var(--navy); outline-offset: 3px; }
