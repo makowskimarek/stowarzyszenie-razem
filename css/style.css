@@ -199,10 +199,10 @@ address { font-style: normal; margin-bottom: .6rem; }
 @media (min-width: 40rem) { .person { grid-template-columns: 11rem 1fr; gap: 2.5rem; } }
 
 /* Ikony-linki w stopce */
-.footer-links { display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.footer-links { display: flex; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
 .footer-links li { margin: 0; }
 .footer-logo { display: inline-block; }
-.footer-logo img { display: block; width: 3.25rem; height: 3.25rem; object-fit: contain; }
+.footer-logo img { display: block; width: 7.3125rem; height: 7.3125rem; object-fit: contain; }
 .footer-logo:focus-visible img { outline: 3px solid var(--navy); outline-offset: 3px; }
 
 /* ---- Aktualności ---- */
