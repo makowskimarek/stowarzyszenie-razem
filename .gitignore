@@ -1,0 +1,7 @@
+node_modules/
+keystatic-app/.next/
+.env
+.env.local
+.env*.local
+.wrangler/
+.vercel/

@@ -81,3 +81,9 @@ html.a11y-c2 .file-meta { color: #000; }
 html.a11y-c2 .footer-bottom { border-color: #ffe94d; }
 
 @media print { .a11y-bar { display: none !important; } }
+
+/* ---- Aktualności ---- */
+html.a11y-c1 .news-item { background: #000; border: 2px solid #ffe94d; }
+html.a11y-c1 .news-date { color: #ffe94d; }
+html.a11y-c2 .news-item { background: #ffe94d; border: 2px solid #000; }
+html.a11y-c2 .news-date { color: #000; }

@@ -204,3 +204,17 @@ address { font-style: normal; margin-bottom: .6rem; }
 .footer-logo { display: inline-block; }
 .footer-logo img { display: block; width: 3.25rem; height: 3.25rem; object-fit: contain; }
 .footer-logo:focus-visible img { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+/* ---- Aktualności ---- */
+.news-list { display: grid; gap: 1.25rem; margin-bottom: 2rem; }
+.news-list.plain li { margin: 0; }
+.news-item { display: grid; grid-template-columns: 1fr; gap: 1.25rem; padding: 1.5rem; background: var(--cream); border-radius: var(--radius); }
+.news-item:has(.news-img) { grid-template-columns: minmax(0, 14rem) 1fr; align-items: start; }
+.news-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: calc(var(--radius) - .4rem); }
+.news-date { margin: 0 0 .4em; font-weight: 700; color: var(--green-dark); }
+.news-item h2 { margin-top: 0; font-size: clamp(1.3rem, 1.1rem + .8vw, 1.6rem); }
+.news-item p:last-child { margin-bottom: 0; }
+.news-more { font-weight: 700; }
+.news-hero { width: 100%; max-width: 50rem; border-radius: var(--radius); margin-bottom: 1.5rem; }
+.page-head .news-date { margin-bottom: .6em; }
+@media (max-width: 40rem) { .news-item:has(.news-img) { grid-template-columns: 1fr; } }
