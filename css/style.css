@@ -167,7 +167,7 @@ html:not(.js) .sub { display: block; }
 .site-footer a { color: var(--navy); }
 .footer-title { color: var(--navy); }
 .footer-grid { display: grid; gap: 2rem; }
-@media (min-width: 48rem) { .footer-grid { grid-template-columns: 3fr 2fr; } }
+@media (min-width: 48rem) { .footer-grid { grid-template-columns: 3fr 2fr; } .footer-grid > :last-child { justify-self: end; } }
 .footer-title { font-weight: 700; font-size: 1.15rem; margin-bottom: .5rem; }
 address { font-style: normal; margin-bottom: .6rem; }
 .plain { list-style: none; padding: 0; }
@@ -199,7 +199,7 @@ address { font-style: normal; margin-bottom: .6rem; }
 @media (min-width: 40rem) { .person { grid-template-columns: 11rem 1fr; gap: 2.5rem; } }
 
 /* Ikony-linki w stopce */
-.footer-links { display: flex; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+.footer-links { display: flex; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: flex-end; }
 .footer-links li { margin: 0; }
 .footer-logo { display: inline-block; }
 .footer-logo img { display: block; width: 7.3125rem; height: 7.3125rem; object-fit: contain; }
