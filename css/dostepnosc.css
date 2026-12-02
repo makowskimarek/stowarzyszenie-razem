@@ -13,9 +13,9 @@
 .a11y-k-c1, .a11y-k-c2 { border-color: #888; }
 @media (max-width: 61.99rem) { .a11y-bar { justify-content: flex-start; } }
 @media (min-width: 62rem) {
-  .header-row { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "tools tools" "brand nav"; align-items: center; column-gap: 1.5rem; }
+  .header-row { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "brand tools" "brand nav"; align-items: center; gap: .5rem 1.5rem; }
   .a11y-bar { grid-area: tools; }
-  .header-row .brand { grid-area: brand; }
+  .header-row .brand { grid-area: brand; align-self: center; width: clamp(8rem, 13vw, 12rem); }
   .header-row .main-nav { grid-area: nav; justify-self: end; }
 }
 
