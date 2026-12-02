@@ -26,7 +26,13 @@ export default config({
           multiline: true,
           validation: { isRequired: false },
         }),
-        content:  fields.markdoc({ label: 'Treść', extension: 'md' }),
+        content:  fields.markdoc({
+          label: 'Treść',
+          extension: 'md',
+          options: {
+            image: { directory: 'img/aktualnosci', publicPath: '/img/aktualnosci/' },
+          },
+        }),
       },
     }),
   },

@@ -36,15 +36,17 @@ function getPosts() {
     .filter(f => /\.(md|mdoc)$/.test(f))
     .map(file => {
       const { data, content } = matter(fs.readFileSync(path.join(CONTENT, file), 'utf-8'))
-      const img = data.image ? path.posix.basename(String(data.image)) : ''
+      // Keystatic zapisuje ścieżkę z podkatalogiem wpisu, np. /img/aktualnosci/<slug>/image.jpg
+      const image = String(data.image || '').replace(/^\//, '')
       return {
         slug: file.replace(/\.(md|mdoc)$/, ''),
         title: String(data.title || ''),
         date: toIso(data.date),
         excerpt: String(data.excerpt || ''),
-        image: img ? `img/aktualnosci/${img}` : '',
+        image,
         imageAlt: String(data.imageAlt || ''),
-        html: marked(content),
+        // zdjęcia w treści: strony wpisów leżą w aktualnosci/, więc /img/ -> ../img/
+        html: marked(content).replace(/src="\/img\//g, 'src="../img/'),
       }
     })
     .sort((a, b) => b.date.localeCompare(a.date))
@@ -118,7 +120,7 @@ ${p.image ? `  <img class="news-img" src="${esc(p.image)}" alt="${esc(p.imageAlt
   <h1>${esc(p.title)}</h1>
 </div></div>
 <div class="wrap prose">
-${p.image ? `<img class="news-hero" src="${esc(p.image)}" alt="${esc(p.imageAlt)}">\n` : ''}${p.html}
+${p.image ? `<img class="news-hero" src="../${esc(p.image)}" alt="${esc(p.imageAlt)}">\n` : ''}${p.html}
 <p><a href="../aktualnosci.html">Wszystkie aktualności</a></p>
 </div>`
     fs.writeFileSync(path.join(OUT_DIR, `${p.slug}.html`), page({
