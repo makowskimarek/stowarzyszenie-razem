@@ -1,7 +1,9 @@
 ---
 title: Przekaż 1,5% podatku Stowarzyszeniu „RAZEM”
-date: 2026-11-15
-excerpt: Rozliczając PIT, możesz wesprzeć dzieci i młodzież z niepełnosprawnościami. To nic nie kosztuje, a bardzo pomaga.
+date: 2026-11-22
+excerpt: >-
+  Rozliczając PIT, możesz wesprzeć dzieci i młodzież z niepełnosprawnościami. To
+  nic nie kosztuje, a bardzo pomaga.
 ---
 Rozliczając podatek, możesz przekazać **1,5%** swojego podatku na rzecz Stowarzyszenia „RAZEM”.
 
